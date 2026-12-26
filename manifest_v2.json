@@ -1,0 +1,37 @@
+{
+  "item": {
+    "id": "com.lingxi.pickupcodes",
+    "restype": "quick_app",
+    "name": "取件码",
+    "description": "# 取件码\n\n一个纯离线的腕上取件码管理工具：记录驿站 / 快递柜的取件码，取件后一键标记，已取的自动归档。\n适用场景：已知取件码，无法带手机取快递，又不想记号码\n\n## 功能\n\n| 功能 | 说明 |\n| --- | --- |\n| 取件码列表 | 待取的排前面（新添加的在上），已取的沉底并变灰；顶部实时显示待取 / 已取数量 |\n| 添加取件码 | 独立添加页，内置大按键数字键盘：数字 `0-9`、`-`、退格（长按退格清空）、清空；支持来源标签：驿站 / 快递柜 / 京东 / 其他；最多 12 位，至少 3 位 |\n| 删除取件码 | 详情页「删除取件码」→ 变为「再点一次确认删除」→ 再次点击才真正删除，可点「取消删除」 |\n| 切换取件状态 | 列表里点左侧圆圈直接切换；或进入详情页点「标记为已取 / 恢复为待取」 |\n| 主题色 | 设置页内置 6 套配色：蓝（默认）/ 青 / 紫 / 橙 / 绿 / 粉，按钮、标签、卡片底色、状态文字一起换 |\n| 震动开关 | 设置页可关闭 / 开启操作震动；开启时点按键、切换状态、删除都有震动反馈 |\n| 恢复默认设置 | 一键回到蓝色主题 + 开启震动 |\n\n防重复：同一取件码如果还在待取列表里，会被拦截并提示「待取列表里已有这个码」；已取的旧记录不拦截，方便驿站复用取件码。",
+    "preview": [
+      "media/preview-01-list.png",
+      "media/preview-02-add.png",
+      "media/preview-03-pickup-status.png",
+      "media/preview-04-delete-confirm.png",
+      "media/preview-05-themes.png"
+    ],
+    "icon": "media/icon-192x192.png",
+    "cover": "media/cover-1200x800.png",
+    "author": [
+      {
+        "name": "lingxi",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.lingxi.pickupcodes.release.1.2.0.rpk",
+      "versionCode": 3
+    },
+    "xmb11nfc": {
+      "version": "1.2.0",
+      "file_name": "downloads/com.lingxi.pickupcodes.release.1.2.0.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {}
+}
