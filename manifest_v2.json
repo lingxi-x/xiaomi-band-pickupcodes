@@ -33,5 +33,7 @@
       "versionCode": 3
     }
   },
-  "ext": {}
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
 }
