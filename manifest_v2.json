@@ -22,18 +22,16 @@
   },
   "links": [],
   "downloads": {
-    "xmb11": {
+    "xmb11nfc": {
       "version": "1.2.0",
       "file_name": "downloads/com.lingxi.pickupcodes.release.1.2.0.rpk",
       "versionCode": 3
     },
-    "xmb11nfc": {
+    "xmb11": {
       "version": "1.2.0",
       "file_name": "downloads/com.lingxi.pickupcodes.release.1.2.0.rpk",
       "versionCode": 3
     }
   },
-  "ext": {
-    "enableAstroBoxCreatorFeatures": true
-  }
+  "ext": {}
 }
