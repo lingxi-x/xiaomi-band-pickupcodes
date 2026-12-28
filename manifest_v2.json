@@ -20,7 +20,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "来电赞助",
+      "url": "https://afdian.com/a/lingxiwind",
+      "icon": "money-wavy"
+    }
+  ],
   "downloads": {
     "xmb11nfc": {
       "version": "1.2.0",
